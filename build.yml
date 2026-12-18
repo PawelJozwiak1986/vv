@@ -1,4 +1,4 @@
-name: Build VST3 (Windows)
+name: github/workflows/Build VST3 (Windows)
 
 on:
   push:
